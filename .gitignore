@@ -1,0 +1,13 @@
+/build
+/dist
+/qwc
+/data
+/includes
+/layouts
+/output
+/content
+/static
+/test
+/site/output
+/site/.output.backup
+/site/.output.temp
